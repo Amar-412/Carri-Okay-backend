@@ -21,6 +21,9 @@ public class User {
     @Email(message = "Invalid email")
     private String email;
 
+    @Column(name = "profile_image")
+    private String profileImage;
+    
     @JsonProperty(access = JsonProperty.Access.WRITE_ONLY)
     private String password;
 
@@ -94,5 +97,13 @@ public class User {
 
     public void setResources(List<Resource> resources) {
         this.resources = resources;
+    }
+    
+    public String getProfileImage() {
+        return profileImage;
+    }
+
+    public void setProfileImage(String profileImage) {
+        this.profileImage = profileImage;
     }
 }
